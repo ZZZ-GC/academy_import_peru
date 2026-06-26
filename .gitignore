@@ -1,0 +1,8 @@
+# Archivos temporales o de vista previa
+preview-*.png
+*.zip
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
